@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enhanced Travel Web Page</title>
+
+</head>
+<body>
+    <header>
+        <h1>Travel Explorer</h1>
+        <p>Discover the beauty of Kenya with us!</p>
+    </header>
+    <main>
+        <!--Destination Section-->
+        <section id="destinations">
+            <h2>Popular Destinations</h2>
+            <ol>
+                <li><a href="#nairobi">Nairobi</a></li>
+                <li><a href="#mombasa">Mombasa</a></li>
+                <li><a href="#kisumu">Kisumu</a></li>
+            </ol>
+            <h2>Nested lists</h2>
+            <ol>
+                <li>Nairobi
+                    <ul>
+                        <li>National Park</li>
+                        <li>Giraffe Centre</li>
+                    </ul>
+                </li>
+                <li>Mombasa
+                    <ul>
+                        <li>Beaches</li>
+                        <li>Old Town</li>
+                    </ul>
+                </li>
+                <li>Kisumu
+                    <ul>
+                        <li>Lake Victoria</li>
+                        <li>Kisumu Museum</li>
+                    </ul>
+                </li>
+            </ul>
+        </section>
+        <h2>Multimedia Section</h2>
+        <section>
+            <h3>Image Gallery</h3>
+            <p>Explore stunning images from our destinations.</p>
+            <img src="https://images.unsplash.com/photo-1542608634-473b66bc0490?w=500&auto=format&fit=crop&q=60&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxzZWFyY2h8Mnx8ZnJlZSUyMGltYWdlcyUyMG9mJTIwZ2lyYWZmZXN8ZW58MHx8MHx8fDA%3D" alt="Giraffes in a park" />
+            <br>
+            <h3>Video Tours</h3>
+            <p>Watch our video tours to get a glimpse of the adventures that await you.</p>
+            <video controls width="400" height="300">
+                <source src="https://videos.pexels.com/video-files/15896377/15896377-hd_1920_1080_30fps.mp4" type="video/mp4">
+                Your browser does not support the video tag.
+                <br>
+                <h3><audio controls>
+                    <source src="https://www.pexels.com/audio/1234567/" type="audio/mp3">
+                    Your browser does not support the audio tag.
+                </audio></h3>
+        </section>
+        <h2>Travel Deals Table</h2>
+        <table border="1">
+            <thead>
+                <tr>
+                    <th>Destination</th>
+                        <th>Deal Price</th>
+                        <th>Travel Dates</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Nairobi</td>
+                        <td>$999</td>
+                        <td>August 10 - August 15</td>
+                    </tr>
+                    <tr>
+                        <td>Mombasa</td>
+                        <td>$799</td>
+                        <td>August 6 - August 12</td>
+                    </tr>
+                    <tr>
+                        <td>Kisumu</td>
+                        <td>$599</td>
+                        <td>August 20 - August 30</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+        <h2>Booking Form</h2>
+        <form action="#" method="post">
+            <label for="name">Full Name:</label>
+            <input type="text" id="name" name="name" required>
+            <br><br>
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" required>
+            <br><br>
+            <label for="destination">Select Destination:</label>
+            <select id="destination" name="destination">
+                <option value="nairobi">Nairobi</option>
+                <option value="mombasa">Mombasa</option>
+                <option value="kisumu">Kisumu</option>
+            </select>
+            <br><br>
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" required>
+            <label for="gender">Gender:</label>
+            <select id="gender" name="gender" required>
+                <option value="male">Male</option>
+                <option value="female">Female</option>
+                <option value="other">Other</option>
+            </select>
+            <br><br>
+            <label for="travel-dates">Travel Dates:</label>
+            <input type="date" id="travel-dates" name="travel-dates" required>
+            <br><br>
+            <input type="submit" value="Book Now">
+
+    </main>
+        <section>
+            <h2>Contact Us</h2>
+            <p>If you have any questions, feel free to reach out to us!</p>
+            <address>
+                <strong>Email:</strong> <a href="mailto:info@travelwebpage.com">info@travelwebpage.com</a>
+            </address>
+        </section>
+    <footer>Travel Webpage</footer>
+        <p> 2025 Enhanced Form. All rights reserved.</p>
+    </footer>
+</body>
+</html>
